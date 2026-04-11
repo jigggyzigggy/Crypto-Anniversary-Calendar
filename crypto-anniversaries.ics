@@ -1,0 +1,269 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Crypto Anniversary Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crypto Anniversaries
+X-WR-CALDESC:CEX founding dates and crypto key figure anniversaries
+BEGIN:VEVENT
+UID:crypto-ann-01-03-0@cryptocalendar.local
+DTSTART;VALUE=DATE:20250103
+DTEND;VALUE=DATE:20250104
+RRULE:FREQ=YEARLY
+SUMMARY:🪙 [Milestone] Bitcoin genesis block
+DESCRIPTION:Satoshi mines block #0 — birth of Bitcoin\nFounded/Born: 2009
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-01-09-1@cryptocalendar.local
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] bitFlyer founded
+DESCRIPTION:Japan's largest exchange launched by Yuzo Kano\nFounded/Born: 2014
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-01-15-2@cryptocalendar.local
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Poloniex founded
+DESCRIPTION:Delaware-based CEX by Tristan D'Agosta\nFounded/Born: 2014
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-01-20-3@cryptocalendar.local
+DTSTART;VALUE=DATE:20250120
+DTEND;VALUE=DATE:20250121
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] KuCoin founded
+DESCRIPTION:Singapore exchange with 750+ tokens\nFounded/Born: 2017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-01-25-4@cryptocalendar.local
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Brian Armstrong birthday
+DESCRIPTION:Coinbase CEO born Jan 25, 1983\nFounded/Born: 1983
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-01-31-5@cryptocalendar.local
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Vitalik Buterin birthday
+DESCRIPTION:Ethereum co-founder born Jan 31, 1994\nFounded/Born: 1994
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-02-03-6@cryptocalendar.local
+DTSTART;VALUE=DATE:20250203
+DTEND;VALUE=DATE:20250204
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Changpeng Zhao (CZ) birthday
+DESCRIPTION:Binance founder born Feb 3, 1977\nFounded/Born: 1977
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-02-14-7@cryptocalendar.local
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Kraken founded
+DESCRIPTION:Jesse Powell founds Kraken in San Francisco\nFounded/Born: 2011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-03-05-8@cryptocalendar.local
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] MEXC Global founded
+DESCRIPTION:Fast-listing CEX launched in Singapore\nFounded/Born: 2018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-03-25-9@cryptocalendar.local
+DTSTART;VALUE=DATE:20250325
+DTEND;VALUE=DATE:20250326
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Bitstamp founded
+DESCRIPTION:Europe's oldest running crypto exchange\nFounded/Born: 2011
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-04-05-10@cryptocalendar.local
+DTSTART;VALUE=DATE:20250405
+DTEND;VALUE=DATE:20250406
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Satoshi Nakamoto birthday
+DESCRIPTION:Bitcoin creator's listed birthday on P2P Foundation (symbolic)\nFounded/Born: 1975
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-04-22-11@cryptocalendar.local
+DTSTART;VALUE=DATE:20250422
+DTEND;VALUE=DATE:20250423
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Gate.io founded
+DESCRIPTION:Global CEX launched by Lin Han\nFounded/Born: 2013
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-05-01-12@cryptocalendar.local
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] OKX founded
+DESCRIPTION:Formerly OKEx, founded by Star Xu\nFounded/Born: 2017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-05-10-13@cryptocalendar.local
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Anatoly Yakovenko birthday
+DESCRIPTION:Solana co-founder born ~1981\nFounded/Born: 1981
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-05-22-14@cryptocalendar.local
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20250523
+RRULE:FREQ=YEARLY
+SUMMARY:🪙 [Milestone] Bitcoin Pizza Day
+DESCRIPTION:Laszlo Hanyecz buys 2 pizzas for 10,000 BTC (2010)\nFounded/Born: 2010
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-06-03-15@cryptocalendar.local
+DTSTART;VALUE=DATE:20250603
+DTEND;VALUE=DATE:20250604
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Crypto.com founded
+DESCRIPTION:Kris Marszalek launches Crypto.com in Hong Kong\nFounded/Born: 2016
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-06-20-16@cryptocalendar.local
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Coinbase founded
+DESCRIPTION:Brian Armstrong & Fred Ehrsam found Coinbase\nFounded/Born: 2012
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-07-14-17@cryptocalendar.local
+DTSTART;VALUE=DATE:20250714
+DTEND;VALUE=DATE:20250715
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Binance launched
+DESCRIPTION:CZ officially opens Binance for trading\nFounded/Born: 2017
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-07-30-18@cryptocalendar.local
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Justin Sun birthday
+DESCRIPTION:Tron & HTX founder born Jul 30, 1990\nFounded/Born: 1990
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-08-01-19@cryptocalendar.local
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Bybit founded
+DESCRIPTION:Ben Zhou launches Bybit as a derivatives-first exchange\nFounded/Born: 2018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-08-03-20@cryptocalendar.local
+DTSTART;VALUE=DATE:20250803
+DTEND;VALUE=DATE:20250804
+RRULE:FREQ=YEARLY
+SUMMARY:👤 [Person] Gracy Chen birthday
+DESCRIPTION:Bitget CEO born 1987\nFounded/Born: 1987
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-09-14-21@cryptocalendar.local
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Kraken trading opens
+DESCRIPTION:Kraken goes live for public trading\nFounded/Born: 2013
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-09-18-22@cryptocalendar.local
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Bitget founded
+DESCRIPTION:Derivatives exchange launched\nFounded/Born: 2018
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-10-31-23@cryptocalendar.local
+DTSTART;VALUE=DATE:20251031
+DTEND;VALUE=DATE:20251101
+RRULE:FREQ=YEARLY
+SUMMARY:🪙 [Milestone] Bitcoin whitepaper day
+DESCRIPTION:Satoshi publishes 'Bitcoin: A Peer-to-Peer Electronic Cash System'\nFounded/Born: 2008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-11-01-24@cryptocalendar.local
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] CEX.IO founded
+DESCRIPTION:Oleksandr Lutskevych founds CEX.IO in London\nFounded/Born: 2013
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-11-03-25@cryptocalendar.local
+DTSTART;VALUE=DATE:20251103
+DTEND;VALUE=DATE:20251104
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Gemini founded
+DESCRIPTION:Winklevoss twins launch Gemini in New York\nFounded/Born: 2014
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-11-09-26@cryptocalendar.local
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+RRULE:FREQ=YEARLY
+SUMMARY:🪙 [Milestone] Bitcoin whitepaper anniversary
+DESCRIPTION:Annual community celebration of the whitepaper release\nFounded/Born: 2008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-12-01-27@cryptocalendar.local
+DTSTART;VALUE=DATE:20251201
+DTEND;VALUE=DATE:20251202
+RRULE:FREQ=YEARLY
+SUMMARY:🏦 [Exchange] Huobi founded
+DESCRIPTION:Leon Li founds Huobi in Beijing\nFounded/Born: 2013
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crypto-ann-12-13-28@cryptocalendar.local
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+RRULE:FREQ=YEARLY
+SUMMARY:🪙 [Milestone] Satoshi's last forum post
+DESCRIPTION:Satoshi's final BitcoinTalk post, signing off (2010)\nFounded/Born: 2010
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
